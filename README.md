@@ -10,6 +10,7 @@ CAROBAR is a proposed online marketplace concept for pre-owned cars. It aims to 
 > Academic project for the ADOBE Digital Marketing Skill Development assignment (PGDM, Batch 2026–28). CAROBAR is a proposed concept, not a claim of an operating marketplace.
 
 ## Project contents
+- [Campaign dashboard](dashboard.html)
 - [Brand introduction](01-brand/brand-introduction.md)
 - [Campaign objectives and target audience](02-strategy/objectives-and-audience.md)
 - [Digital marketing strategy](02-strategy/digital-marketing-strategy.md)
