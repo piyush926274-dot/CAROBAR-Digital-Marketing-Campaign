@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAROBAR | Campaign Dashboard</title>
+<style>
+:root{--navy:#092858;--red:#d71920;--ink:#172033;--muted:#64748b;--bg:#f3f6fb;--line:#e5eaf2}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Arial,Helvetica,sans-serif;color:var(--ink)}
+header{background:var(--navy);color:#fff;padding:28px max(5vw,20px);border-bottom:6px solid var(--red)}
+header .brand{font-size:clamp(24px,4vw,38px);font-weight:900;font-style:italic;letter-spacing:1px}
+header p{margin:8px 0 0;color:#e7edf8}
+main{max-width:1100px;margin:28px auto;padding:0 18px}
+.note{background:#fff7e6;border:1px solid #f2d69a;border-radius:10px;padding:13px 16px;color:#76520c;font-size:14px;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:15px}
+.card{background:white;border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 3px 12px #0b27540a}
+.label{font-size:13px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.5px}
+.value{font-size:32px;font-weight:800;color:var(--navy);margin:12px 0 5px}
+.sub{font-size:12px;color:var(--muted)}
+section{margin-top:24px}
+h2{font-size:20px;color:var(--navy);margin:0 0 14px}
+.bar-row{display:grid;grid-template-columns:160px 1fr 70px;gap:12px;align-items:center;margin:17px 0;font-size:14px}
+.track{height:13px;background:#e9edf4;border-radius:99px;overflow:hidden}
+.fill{height:100%;background:var(--red);border-radius:99px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:13px 15px;border-bottom:1px solid var(--line);font-size:14px}
+th{background:var(--navy);color:#fff}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:30px}
+@media(max-width:540px){.bar-row{grid-template-columns:110px 1fr 55px;font-size:12px}.value{font-size:27px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">CAROBAR</div>
+  <p>Har Deal Mein Bharosa. | Digital Marketing Campaign Dashboard</p>
+</header>
+<main>
+  <div class="note"><strong>Academic demonstration:</strong> These are proposed 30-day campaign targets, not live campaign analytics or actual results. No live advertising data is connected.</div>
+  <section>
+    <h2>Campaign overview · 30-day plan</h2>
+    <div class="grid">
+      <div class="card"><div class="label">Brand reach target</div><div class="value">10,000</div><div class="sub">People to reach</div></div>
+      <div class="card"><div class="label">Engagement target</div><div class="value">500</div><div class="sub">Likes, comments, shares and saves</div></div>
+      <div class="card"><div class="label">Website visits target</div><div class="value">1,000</div><div class="sub">Landing-page visits</div></div>
+      <div class="card"><div class="label">Enquiry target</div><div class="value">50</div><div class="sub">Potential buyer / seller enquiries</div></div>
+    </div>
+  </section>
+  <section class="card">
+    <h2>Planned channel mix</h2>
+    <div class="bar-row"><span>Google Ads</span><div class="track"><div class="fill" style="width:90%"></div></div><strong>Search</strong></div>
+    <div class="bar-row"><span>Instagram</span><div class="track"><div class="fill" style="width:82%"></div></div><strong>Reels</strong></div>
+    <div class="bar-row"><span>Facebook</span><div class="track"><div class="fill" style="width:68%"></div></div><strong>Community</strong></div>
+    <div class="bar-row"><span>LinkedIn</span><div class="track"><div class="fill" style="width:48%"></div></div><strong>Brand</strong></div>
+    <p class="sub">Bars show a qualitative planned emphasis for the project, not measured spend or performance.</p>
+  </section>
+  <section>
+    <h2>Campaign plan by platform</h2>
+    <table>
+      <thead><tr><th>Platform</th><th>Activity</th><th>Primary purpose</th></tr></thead>
+      <tbody>
+        <tr><td>Google Ads</td><td>Search ad draft and keyword plan</td><td>Capture active search interest</td></tr>
+        <tr><td>Instagram</td><td>Reels, stories and car creatives</td><td>Awareness and engagement</td></tr>
+        <tr><td>Facebook</td><td>Brand posts and community content</td><td>Reach local audiences</td></tr>
+        <tr><td>LinkedIn</td><td>Professional brand introduction</td><td>Build brand credibility</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="card">
+    <h2>Key performance indicators to track</h2>
+    <p>Reach · Impressions · Clicks · Click-through rate · Website sessions · Enquiries · Likes · Comments · Shares · Saves</p>
+    <p class="sub">Once a campaign is actually run, replace the planning targets with verified results from the relevant platform analytics.</p>
+  </section>
+</main>
+<footer>CAROBAR · ADOBE Digital Marketing Skill Development Project · PGDM 2026–28</footer>
+</body>
+</html>
