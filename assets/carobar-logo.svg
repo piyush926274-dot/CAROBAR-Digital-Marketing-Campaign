@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="720" viewBox="0 0 1600 720">
+<rect width="1600" height="720" fill="#fff"/>
+<g fill="none" stroke="#092858" stroke-width="24" stroke-linecap="round">
+<path d="M85 360 Q95 225 300 180 L470 180 Q610 45 825 90 Q1030 135 1160 190"/>
+<path d="M92 360 Q120 265 285 245"/>
+</g>
+<path d="M805 235 Q1120 150 1440 240" fill="none" stroke="#d71920" stroke-width="20"/>
+<path d="M85 365 Q110 300 185 285 L240 280 L210 335 L145 355" fill="#092858"/>
+<text x="90" y="545" font-family="Arial,Helvetica,sans-serif" font-size="235" font-weight="900" font-style="italic" letter-spacing="-13" fill="#092858">CAR</text>
+<text x="1000" y="545" font-family="Arial,Helvetica,sans-serif" font-size="235" font-weight="900" font-style="italic" letter-spacing="-13" fill="#092858">BAR</text>
+<g transform="translate(875 435)">
+<circle r="103" fill="#1b1b1b" stroke="#333" stroke-width="13"/>
+<circle r="79" fill="#aeb4bd" stroke="#e7e9ec" stroke-width="10"/>
+<circle r="65" fill="#222" stroke="#777" stroke-width="7"/>
+<g stroke="#e8e8e8" stroke-width="12" stroke-linecap="round">
+<path d="M0 -62 V62 M-62 0 H62 M-44 -44 L44 44 M44 -44 L-44 44"/>
+<path d="M-24 -57 L24 57 M24 -57 L-24 57" stroke-width="8"/>
+</g><circle r="17" fill="#d5d8dc" stroke="#777" stroke-width="5"/>
+</g>
+<path d="M55 630 H360 M1240 630 H1545" stroke="#d71920" stroke-width="13"/>
+<text x="800" y="665" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="72" font-style="italic" font-weight="700" fill="#092858">Har Deal Mein Bharosa.</text>
+</svg>
