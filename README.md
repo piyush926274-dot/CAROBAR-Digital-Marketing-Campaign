@@ -1,7 +1,5 @@
 # CAROBAR – Digital Marketing Campaign
 
-![CAROBAR logo](assets/carobar-logo.webp)
-
 **Tagline: Har Deal Mein Bharosa.**  
 **Campaign theme: Find Your Ride. Make Your Move.**
 
@@ -18,7 +16,6 @@ CAROBAR is a proposed online marketplace concept for pre-owned cars. It aims to 
 - [Campaign timeline and measurement](05-measurement/timeline-and-kpis.md)
 - [Final project report](06-report/final-project-report.md)
 - [Updated Word report](06-report/CAROBAR_Digital_Marketing_Project_Report_Updated.docx)
-- [Official logo](assets/carobar-logo.webp)
 
 ## Campaign overview
 The plan combines Google Search Ads with organic content on Instagram, Facebook and LinkedIn. It focuses on brand awareness, relevant traffic and enquiries from prospective buyers and sellers.
