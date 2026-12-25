@@ -1,5 +1,7 @@
 # CAROBAR – Digital Marketing Campaign
 
+![CAROBAR logo](assets/carobar-logo.svg)
+
 **Tagline: Har Deal Mein Bharosa.**  
 **Campaign theme: Find Your Ride. Make Your Move.**
 
@@ -33,3 +35,7 @@ The reach, engagement, visit and enquiry numbers in this repository are proposed
 
 ## Brand identity
 Navy blue, red and white are used in the supplied logo. The brand promise is expressed through the line **“Har Deal Mein Bharosa.”**
+
+
+## Brand logo
+The CAROBAR logo artwork is available at [assets/carobar-logo.svg](assets/carobar-logo.svg).
