@@ -40,3 +40,9 @@ Navy blue, red and white are used in the supplied logo. The brand promise is exp
 
 ## Brand logo
 The CAROBAR logo artwork is available at [assets/carobar-logo.svg](assets/carobar-logo.svg).
+
+## Dashboard preview
+
+![CAROBAR campaign dashboard](assets/dashboard-preview.svg)
+
+[Open interactive dashboard](dashboard.html)
